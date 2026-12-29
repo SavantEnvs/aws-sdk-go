@@ -1,0 +1,7 @@
+fuzz internal/ini
+xmlutil mayhem/harnesses/xml
+jsonutil mayhem/harnesses/json
+eventstream mayhem/harnesses/eventstream
+arn mayhem/harnesses/arn
+endpoints mayhem/harnesses/endpoints
+dynamodbattribute mayhem/harnesses/ddb

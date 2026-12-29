@@ -1,0 +1,6 @@
+project: savantenvs/aws-sdk-go
+target: endpoints
+cmds:
+  - cmd: /mayhem/endpoints
+    libfuzzer: true
+    timeout: 10

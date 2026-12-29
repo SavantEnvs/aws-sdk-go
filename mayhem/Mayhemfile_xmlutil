@@ -1,0 +1,6 @@
+project: savantenvs/aws-sdk-go
+target: xmlutil
+cmds:
+  - cmd: /mayhem/xmlutil
+    libfuzzer: true
+    timeout: 10

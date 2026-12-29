@@ -1,0 +1,6 @@
+internal/ini
+aws/arn
+private/protocol/xml/xmlutil
+private/protocol/json/jsonutil
+private/protocol/eventstream
+service/dynamodb/dynamodbattribute

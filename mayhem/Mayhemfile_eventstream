@@ -1,0 +1,6 @@
+project: savantenvs/aws-sdk-go
+target: eventstream
+cmds:
+  - cmd: /mayhem/eventstream
+    libfuzzer: true
+    timeout: 10

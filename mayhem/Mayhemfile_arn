@@ -1,0 +1,10 @@
+project: savantenvs/aws-sdk-go
+target: arn
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/arn/testsuite
+cmds:
+  - cmd: /mayhem/arn
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/arn/arn.dict

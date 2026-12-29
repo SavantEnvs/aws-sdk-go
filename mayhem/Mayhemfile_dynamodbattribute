@@ -1,0 +1,6 @@
+project: savantenvs/aws-sdk-go
+target: dynamodbattribute
+cmds:
+  - cmd: /mayhem/dynamodbattribute
+    libfuzzer: true
+    timeout: 10

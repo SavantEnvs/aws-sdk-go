@@ -1,0 +1,6 @@
+project: savantenvs/aws-sdk-go
+target: jsonutil
+cmds:
+  - cmd: /mayhem/jsonutil
+    libfuzzer: true
+    timeout: 10

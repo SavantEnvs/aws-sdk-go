@@ -1,0 +1,6 @@
+project: savantenvs/aws-sdk-go
+target: fuzz
+cmds:
+  - cmd: /mayhem/fuzz
+    libfuzzer: true
+    timeout: 10
